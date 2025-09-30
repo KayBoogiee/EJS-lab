@@ -1,0 +1,10 @@
+<%- include('partials/nav') %>            
+<title><%= name %></title>               
+<h1><%= name %></h1>                     
+<% menuItems.forEach(item => { %>        
+  <div>                                  
+    <strong><%= item.name %></strong>    
+    $<%= item.price %> (Rating: <%= item.rating %>)  
+    <p><%= item.details %></p>           
+  </div>                                 
+<% }) %>                                 

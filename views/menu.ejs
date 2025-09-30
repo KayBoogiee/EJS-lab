@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+</head>
+<body>
+    <%- include('partials/nav') %>
+  <h1>Full Menu</h1>
+<h2>Mains</h2>
+<% menu.filter(i=>i.category==='Mains').forEach(i=>{ %>
+  <div>
+    <strong><%= i.name %></strong> $<%= i.price %> (Rating: <%= i.rating %>)
+    <p><%= i.details %></p>
+  </div>
+<% }) %>
+
+
+</body>
+</html>
